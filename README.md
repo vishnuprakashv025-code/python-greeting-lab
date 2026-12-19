@@ -1,4 +1,5 @@
-# python-greeting-lab 
+# Git & GitHub — Level 2: Create a Python Repo and Raise a Pull Request
+
 ## Learning goal
 
 Create a new GitHub repository for a tiny Python project, make a simple function, push it, then replace that function with a package-based implementation on a new feature branch and raise a Pull Request.
